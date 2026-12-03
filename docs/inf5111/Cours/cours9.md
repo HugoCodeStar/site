@@ -65,7 +65,6 @@ Les applications de commerce électronique ont souvent besoin d'avoir un schéma
 
 * https://www.mongodb.com/docs/manual/crud/
 * https://www.mongodb.com/docs/manual/aggregation/
-* https://www.mongodb.com/docs/guides/
 
 ## Key-value stores et redis
 
